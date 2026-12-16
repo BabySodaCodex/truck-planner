@@ -1,0 +1,41 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body class="bg-dark">
+        <main class="container py-5">
+  <h1 class="display-6 text-warning fw-bold">Honey Hive Truck Planner</h1>
+  <p class=" text-info lead text-secondary mb-4">Where should we park this week?</p>
+
+  <div class="card shadow-sm mb-4">
+    <div class="card-body">
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-md-5">
+          <label for="city" class="form-label">City</label>
+          <select id="city" class="form-select">
+            <option value="latitude=25.77&longitude=-80.19">Miami</option>
+            <option value="latitude=28.54&longitude=-81.38">Orlando</option>
+            <option value="latitude=30.42&longitude=-87.22">Pensacola</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-3">
+          <label for="days" class="form-label">Days (1–16)</label>
+          <input id="days" type="number" class="form-control" value="3" min="1" max="16">
+        </div>
+        <div class="col-6 col-md-4">
+          <button id="forecast-btn" class="btn btn-warning w-100 fw-bold">Get forecast</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p id="status" class="fw-bold"></p>
+  <ul id="results" class="list-group shadow-sm"></ul>
+</main>
+         <script src="script.js"></script>     
+    </body>
+    </html>
