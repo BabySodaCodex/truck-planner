@@ -11,7 +11,7 @@
   <h1 class="display-6 text-warning fw-bold">Honey Hive Truck Planner</h1>
   <p class=" text-info lead text-secondary mb-4">Where should we park this week?</p>
 
-  <div class="card shadow-sm mb-4">
+  <div class="card shadow-sm mb-4 bg-warning">
     <div class="card-body">
       <div class="row g-3 align-items-end">
         <div class="col-12 col-md-5">
@@ -27,13 +27,13 @@
           <input id="days" type="number" class="form-control" value="3" min="1" max="16">
         </div>
         <div class="col-6 col-md-4">
-          <button id="forecast-btn" class="btn btn-warning w-100 fw-bold">Get forecast</button>
+          <button id="forecast-btn" class="btn btn-outline-dark w-100 fw-bold">Get Forecast</button>
         </div>
       </div>
     </div>
   </div>
 
-  <p id="status" class="fw-bold"></p>
+  <p id="status" class="fw-bold text-info"></p>
   <ul id="results" class="list-group shadow-sm"></ul>
 </main>
          <script src="script.js"></script>     

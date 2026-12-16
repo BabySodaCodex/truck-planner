@@ -32,6 +32,7 @@ async function getForecast() {
 
     statusText.textContent = `${data.daily.time.length}-day forecast`;
   } catch (error) {
+    console.log(error);
     statusText.textContent = "Can't reach the weather server. Check your internet and try again.";
   }
 }
