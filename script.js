@@ -26,7 +26,7 @@ async function getForecast() {
     for (let i = 0; i < data.daily.time.length; i++) {
       const item = document.createElement("li");
       item.className = "list-group-item";
-      item.textContent = `${data.daily.time[i]}: high ${data.daily.temperature_2m_max[i]}°F, ${data.daily.precipitation_probability_max[i]}% chance of rain`;
+      item.textContent = `Date: ${data.daily.time[i]} High temp: ${data.daily.temperature_2m_max[i]}°F, Precipitation: ${data.daily.precipitation_probability_max[i]}% chance of rain`;
       results.appendChild(item);
     }
 
